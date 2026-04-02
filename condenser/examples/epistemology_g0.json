@@ -1,0 +1,18 @@
+{
+    "statements": [
+        "The true complexity of a phenomenon is the length of the shortest program that generates it.",
+        "The best model minimizes the combined cost of encoding the model plus the data given the model.",
+        "The ideal learner assigns higher probability to shorter generating programs.",
+        "Explanation is the reduction of the number of independently acceptable premises needed to account for phenomena.",
+        "When the same abstract structure explains phenomena across unrelated domains, that convergence is strong evidence of truth.",
+        "A good explanation is one where no detail can be changed without destroying its explanatory power.",
+        "Understanding deepens by finding universal structural mappings that reveal equivalences across different domains.",
+        "The generative act of knowledge is hypothesizing the simplest latent structure that would make observations expected.",
+        "Given a constraint on representation size, optimal compression preserves the maximum meaningful signal while discarding noise.",
+        "A representation is fully condensed when further application of the compression operator returns the same representation."
+    ],
+    "metadata": {
+        "source": "Philosophy of knowledge condensation — initial principles",
+        "date": "2026-04-01"
+    }
+}

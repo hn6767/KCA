@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "condenser"
+version = "0.1.0"
+description = "Knowledge Condensation Engine — evolutionary tournament of pairwise merging, scoring, and culling"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.0.0",
+    "click>=8.0",
+    "pydantic>=2.0",
+    "networkx>=3.0",
+    "matplotlib>=3.8",
+    "rich>=13.0",
+]
+
+[project.scripts]
+condenser = "condenser.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["."]
